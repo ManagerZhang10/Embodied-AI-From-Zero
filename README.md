@@ -1,84 +1,59 @@
-# World Models From Zero
+# 具身智能从零开始
 
-A job-oriented learning roadmap for World Models and Embodied AI.
+写给懂大模型、没碰过机器人的人。
 
-This repository is for learners who ask:
+你知道 token、KV cache 和 LoRA。这个仓库从这些你已经懂的东西出发，讲清楚机器人模型在干什么，最后让你在自己的 Mac 上微调一个真的机器人模型。
 
-- How do I get into world models if I only know basic ML or LLMs?
-- Which papers should I read for embodied AI, robotics, autonomous driving, and interactive simulation roles?
-- How do I explain Dreamer, MuZero, JEPA, Genie, Cosmos, and V-JEPA in interviews?
-- What tiny experiments can I run to understand latent dynamics, imagination, and planning?
+[English](./README.en.md)
 
-Most world-model repositories are excellent paper lists. This project is different: it is a learning path with paper deep-dives, minimal runnable labs, interview notes, and role-oriented reading maps.
+## 一个问题串起全部内容
 
-[中文入口](./README.zh-CN.md)
+> 给千问装上两只机械臂，它能干活吗？
 
-## Who This Helps
+它听得懂「把方块放进蓝色方框」，也认得出哪个是方块。还差三样东西：
 
-| Reader goal | What to read first |
-| --- | --- |
-| I want a world-model / embodied AI job | [Job-oriented roadmap](./docs/roadmap/job_oriented_roadmap.md) |
-| I want the core papers, not a giant list | [Paper index](./data/papers.yaml) |
-| I want to explain world models in interviews | [Interview Q&A](./docs/interview/world_model_interview_qa.md) |
-| I want runnable intuition | [Labs](./labs) |
+- **感知**：方块离我多远，我的手在哪？
+- **决策**：先干什么，再干什么？
+- **动作**：每个关节该转到哪里？
 
-## Core Idea
+## 五章，每章十分钟
 
-A world model is a predictive internal model of how an environment evolves. Depending on the research line, it may predict:
+| 章 | 讲什么 | 你会用到的大模型知识 |
+|---|---|---|
+| [1. 看懂一条示范](./docs/guide/01_看懂一条示范.md) | 机器人的训练数据长什么样，动作为什么不等于结果 | 输入与标准答案 |
+| [2. 感知](./docs/guide/02_感知.md) | 从「是什么」到「在哪里」 | 视觉语言模型、蒸馏 |
+| [3. 决策](./docs/guide/03_决策.md) | VLA、世界模型、WAM 三条路线，差别只在遮住哪部分让模型猜 | 预训练目标 |
+| [4. 动作](./docs/guide/04_动作.md) | 为什么一次出 50 步，怎么换一台机器人 | 流匹配、共用词表 |
+| [5. 看演示读榜单](./docs/guide/05_看演示读榜单.md) | 看到「成功率 95%」该追问什么 | 评测 |
 
-- latent states rather than pixels,
-- rewards and values for planning,
-- future video frames or 3D worlds,
-- action-conditioned robot futures,
-- object-centric or physically grounded state transitions.
+## 三级动手
 
-For job preparation, the practical question is not just "what is a world model?" It is:
+| 级别 | 做什么 | 要多久 | 需要什么 |
+|---|---|---|---|
+| 一 | [看懂一条真实示范](./labs/04_look_at_demo/README.md) | 1 分钟 | 任意电脑，不用装东西 |
+| 二 | 世界模型小实验：[学规律](./labs/01_latent_dynamics/README.md)、[在脑内规划](./labs/02_imagination_planning/README.md)、[只预测摘要](./labs/03_jepa_latent_prediction/README.md) | 各几秒 | 任意电脑，不用装东西 |
+| 三 | [微调灵波 LingBot-VLA 2.0](./labs/05_finetune_lingbot/README.md) | 约 2 小时，大半是下载 | M 系列芯片 Mac，24 GB 内存，20 GB 硬盘 |
 
-> What is the state, what is the action, what future is predicted, and how does the prediction help planning, control, data generation, or evaluation?
-
-## What You Can Learn
-
-| Module | What it gives you |
-| --- | --- |
-| Roadmap | A structured path from classic model-based RL to modern physical AI |
-| Paper notes | Key papers explained by mechanism, not just abstract summaries |
-| Labs | CPU-friendly toy experiments for latent dynamics, planning, and JEPA-style prediction |
-| Interview pack | Answer skeletons for common world-model and embodied-AI questions |
-| Paper index | A compact map for choosing what to read for a target role |
-
-## Paper Tracks
-
-- Classic model-based RL: World Models, PlaNet, Dreamer, DreamerV3, MuZero, Plan2Explore, TD-MPC2.
-- Representation-first prediction: I-JEPA, V-JEPA 2, and the four-part Chinese series [JEPA: from collapse to SADL](./docs/jepa_series/README.md) (JEPA & collapse → LeWorldModel → INTACT → SADL).
-- Generative world simulation: Genie, Sora, Cosmos, Cosmos 3.
-- Embodied and driving applications: GAIA-1, robot-learning surveys, action-conditioned video world models.
-
-## Run The Labs
-
-No heavy dependencies are required for the first version.
+先跑第一级，感受一下真实数据：
 
 ```bash
+git clone https://github.com/ManagerZhang10/World-Models-From-Zero.git
 cd World-Models-From-Zero
-python3 labs/01_latent_dynamics/run.py --quick
-python3 labs/02_imagination_planning/run.py --quick
-python3 labs/03_jepa_latent_prediction/run.py --quick
-python3 scripts/check_repo.py
-python3 -m unittest discover -s tests
+python3 labs/04_look_at_demo/run.py --quick
 ```
 
-## How To Use This For Job Preparation
+## 想深入
 
-1. Start with the [job-oriented roadmap](./docs/roadmap/job_oriented_roadmap.md) to understand the main technical branches.
-2. Pick 6-8 papers from `data/papers.yaml` that match your target role: robotics, autonomous driving, video world models, or model-based RL.
-3. Read the notes before reading full papers so you know what mechanism to look for.
-4. Run the three labs and rewrite the results in your own words: state, action, prediction target, and how prediction supports planning or control.
-5. Use the [interview Q&A](./docs/interview/world_model_interview_qa.md) to turn paper knowledge into answers.
-6. Build your own short write-up or portfolio demo from what you learned.
+- **世界模型和 JEPA**：[JEPA 四讲](./docs/jepa_series/README.md)，从表征坍缩讲到 SADL
+- **论文**：[清单](./data/papers.yaml)和 [13 篇笔记](./papers)，从 World Models、Dreamer、MuZero 到 V-JEPA 2、Cosmos
+- **准备找工作**：[学习路线](./docs/roadmap/job_oriented_roadmap.md)、[面试问答](./docs/interview/world_model_interview_qa.md)
 
-## Learning Principles
+## 这里的数字从哪来
 
-- Understand the route before collecting more papers.
-- Prefer mechanisms over hype.
-- Always ask: what is the state, what is the action, what future is predicted, and how is the prediction used?
-- Use tiny experiments to make interview answers concrete.
-- Separate what the paper proves from what the field still needs to solve.
+- 第 1 章和三级实验里的数字，都是用公开数据和公开权重在本机跑出来的，脚本就在仓库里。
+- 别人论文里的数字，旁边都有原文链接。
+- 实验三比较的是模型动作和人的动作有多接近，没有真机执行，不代表任务成功率。
+
+## 参与和许可证
+
+欢迎改错字、修链接、补实验，见 [CONTRIBUTING.md](./CONTRIBUTING.md)。仓库的许可证见 [LICENSE](./LICENSE)，第三方图片、数据和权重各自的许可证写在对应目录里。

@@ -32,6 +32,10 @@ class LabSmokeTests(unittest.TestCase):
         output = self.run_lab("labs/03_jepa_latent_prediction/run.py")
         self.assertIn("Latent future accuracy", output)
 
+    def test_look_at_demo(self) -> None:
+        output = self.run_lab("labs/04_look_at_demo/run.py")
+        self.assertIn("夹爪", output)
+
 
 if __name__ == "__main__":
     unittest.main()

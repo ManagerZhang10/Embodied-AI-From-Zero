@@ -1,0 +1,10 @@
+.venv/
+data/
+weights/
+cache*/
+outputs/
+__pycache__/
+*.safetensors
+*.mp4
+*.parquet
+.DS_Store
