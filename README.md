@@ -64,8 +64,8 @@
 先跑第一级，感受一下真实数据：
 
 ```bash
-git clone https://github.com/ManagerZhang10/World-Models-From-Zero.git
-cd World-Models-From-Zero
+git clone https://github.com/ManagerZhang10/Embodied-AI-From-Zero.git
+cd Embodied-AI-From-Zero
 python3 labs/04_look_at_demo/run.py --quick
 ```
 

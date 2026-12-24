@@ -1,4 +1,4 @@
-# World Models From Zero
+# Embodied AI From Zero
 
 A job-oriented learning roadmap for World Models and Embodied AI.
 
@@ -60,7 +60,7 @@ For job preparation, the practical question is not just "what is a world model?"
 No heavy dependencies are required for the first version.
 
 ```bash
-cd World-Models-From-Zero
+cd Embodied-AI-From-Zero
 python3 labs/01_latent_dynamics/run.py --quick
 python3 labs/02_imagination_planning/run.py --quick
 python3 labs/03_jepa_latent_prediction/run.py --quick
