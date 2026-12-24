@@ -1,0 +1,16 @@
+torch>=2.6
+torchvision
+numpy
+pymunk==7.4.0
+pygame
+opencv-python-headless
+shapely
+pillow
+safetensors
+# 下面几个只有 UVA（wam）用得到
+einops
+timm
+omegaconf
+scipy
+tqdm
+gdown

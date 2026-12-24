@@ -4,6 +4,7 @@
 > 前置：第 1 讲（JEPA、坍缩、SIGReg）。
 > 论文：LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels（Maes、Le Lidec、Scieur、LeCun、Balestriero，arXiv 2603.19312）。
 > 代码：<https://github.com/lucas-maes/le-wm>。本章引用的章节、图、表编号均指论文 v3。
+> 动手：[实验 07](../../labs/07_push_t/README.md) 用官方的 PushT 权重，在自己电脑上看它怎么挑动作。
 
 ## 本章你会搞懂
 

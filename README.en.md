@@ -13,7 +13,7 @@ Most world-model repositories are excellent paper lists. This project is differe
 
 [中文版（主版本）](./README.md)
 
-> The Chinese version is the primary one and covers more: a five-chapter primer for people who know LLMs, a [VLA track](./docs/vla/README.md), [five lectures on world models](./docs/world_models/README.md), and a hands-on lab that [fine-tunes LingBot-VLA 2.0 on a 24 GB Mac](./labs/05_finetune_lingbot/README.md).
+> The Chinese version is the primary one and covers more: a five-chapter primer for people who know LLMs, a [VLA track](./docs/vla/README.md), [five lectures on world models](./docs/world_models/README.md), a simulation lab where [three real models push the same T block](./labs/07_push_t/README.md) (direct policy, world model, world-action model), and a hands-on lab that [fine-tunes LingBot-VLA 2.0 on a 24 GB Mac](./labs/05_finetune_lingbot/README.md).
 
 ## Who This Helps
 

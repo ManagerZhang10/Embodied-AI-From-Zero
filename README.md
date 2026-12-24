@@ -1,8 +1,10 @@
 # 具身智能从零开始
 
-写给懂大模型、没碰过机器人的人。从 VLA 到世界模型，一条线讲完，再动手微调一个。
+写给懂大模型、没碰过机器人的人。概念讲清楚，关键论文串起来，仿真里亲手跑一遍，全程只要一台自己的电脑。
 
-你知道 token、KV cache 和 LoRA。这个仓库从这些你已经懂的东西出发，讲清楚机器人模型在干什么，最后让你在自己的 Mac 上微调一个真的机器人模型。
+![同一张桌子，三种做法](./docs/assets/three.gif)
+
+上面是同一张桌子上的三个真实模型，在一台 Mac 上跑出来的。左边看一眼就动手，中间先在脑子里试 300 种走法，右边动手前先画出之后的画面。读完这里，你会知道它们各自在想什么，也能自己把这三个模型跑起来。
 
 [English](./README.en.md)
 
@@ -21,6 +23,7 @@
 | 你有多久 | 做什么 |
 |---|---|
 | 1 分钟 | 跑[实验 04](./labs/04_look_at_demo/README.md)，看一条真实的机器人数据 |
+| 半小时 | 跑[实验 07](./labs/07_push_t/README.md)，让三种模型各推一遍 T |
 | 1 小时 | 按顺序读下面五章 |
 | 一个周末 | 五章，加上 [VLA 专题](./docs/vla/README.md)和[世界模型五讲](./docs/world_models/README.md)，再[微调一次灵波](./labs/05_finetune_lingbot/README.md) |
 
@@ -38,6 +41,10 @@
 
 ## 第二部分：两条线往深处走
 
+![四条路线，二十篇关键论文](./docs/assets/map.gif)
+
+每篇论文都在回答前一篇留下的问题。想按顺序读原文，看[论文阅读顺序](./docs/reading_list.md)。
+
 **[VLA 专题](./docs/vla/README.md)**　看画面、读指令、直接出动作。从 OpenVLA 到 π1 和灵波，八个问题一个接一个：动作怎么变成 token，怎么又快又细，怎么不忘旧知识，怎么比示范做得更好。
 
 **[世界模型五讲](./docs/world_models/README.md)**　先预测「这么做会怎样」。
@@ -52,14 +59,17 @@
 
 第 5 讲是两条线汇合的地方。对第 2 讲的表征坍缩感兴趣，接着读 [JEPA 四讲](./docs/jepa_series/README.md)。
 
-## 第三部分：三级动手
+## 第三部分：在仿真里动手
+
+不需要机器人。真机的部分以后再补。
 
 | 级别 | 做什么 | 要多久 | 需要什么 |
 |---|---|---|---|
 | 一 | [看懂一条真实示范](./labs/04_look_at_demo/README.md) | 1 分钟 | 任意电脑，不用装东西 |
 | 二 | [绕障碍物，为什么用流匹配](./labs/06_flow_matching/README.md) | 几秒 | 任意电脑，不用装东西 |
 | 二 | 世界模型小实验：[学规律](./labs/01_latent_dynamics/README.md)、[在脑内规划](./labs/02_imagination_planning/README.md)、[只预测摘要](./labs/03_jepa_latent_prediction/README.md) | 各几秒 | 任意电脑，不用装东西 |
-| 三 | [微调灵波 LingBot-VLA 2.0](./labs/05_finetune_lingbot/README.md) | 约 2 小时，大半是下载 | M 系列芯片 Mac，24 GB 内存，20 GB 硬盘 |
+| 三 | **[推 T，三条路线各跑一遍](./labs/07_push_t/README.md)** | 半小时，大半是下载 | M 系列芯片 Mac，3 GB 硬盘放权重 |
+| 四 | [微调灵波 LingBot-VLA 2.0](./labs/05_finetune_lingbot/README.md) | 约 2 小时，大半是下载 | M 系列芯片 Mac，24 GB 内存，20 GB 硬盘 |
 
 先跑第一级，感受一下真实数据：
 

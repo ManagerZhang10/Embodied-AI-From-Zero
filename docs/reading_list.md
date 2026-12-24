@@ -1,5 +1,7 @@
 # 论文阅读顺序
 
+![四条路线，二十篇关键论文](assets/map.gif)
+
 不用全读。先按目标挑一条线，每条线从上往下读，带 ★ 的是必读。
 
 有笔记的论文在「笔记」一列，其余直接看原文。
@@ -8,7 +10,7 @@
 
 | | 论文 | 时间 | 读它是为了知道 |
 |---|---|---|---|
-| ★ | [Diffusion Policy](https://arxiv.org/abs/2303.04137) | 2023-03 | 为什么用生成模型来出动作 |
+| ★ | [Diffusion Policy](https://arxiv.org/abs/2303.04137) | 2023-03 | 为什么用生成模型来出动作，实验 07 用的模型 |
 | ★ | [ACT](https://arxiv.org/abs/2304.13705) | 2023-04 | 为什么要一次输出一段动作 |
 | | [RT-2](https://arxiv.org/abs/2307.15818) | 2023-07 | 动作第一次被当成语言模型的 token |
 | | [Octo](https://arxiv.org/abs/2405.12213) | 2024-05 | 早期的开源通用策略，常被拿来当对照 |
@@ -50,7 +52,7 @@
 | | [V-JEPA](https://arxiv.org/abs/2404.08471) | 2024-02 | 搬到视频上 | |
 | ★ | [V-JEPA 2](https://arxiv.org/abs/2506.09985) | 2025-06 | 用特征预测来开机械臂 | [有](../papers/2025_vjepa2/note.md) |
 | | [LeJEPA](https://arxiv.org/abs/2511.08544) | 2025-11 | 怎么防止表征坍缩 | [四讲第 1 讲](jepa_series/01_jepa_and_collapse.md) |
-| ★ | [LeWorldModel](https://arxiv.org/abs/2603.19312) | 2026-03 | 从像素端到端训练的小模型 | [四讲第 2 讲](jepa_series/02_leworldmodel.md) |
+| ★ | [LeWorldModel](https://arxiv.org/abs/2603.19312) | 2026-03 | 从像素端到端训练的小模型，实验 07 用的模型 | [四讲第 2 讲](jepa_series/02_leworldmodel.md) |
 | | [RoboJEPA](https://arxiv.org/abs/2610.10515) | 2026-10 | 放大之后会怎样 | |
 
 配套正文：[JEPA 四讲](jepa_series/README.md)
@@ -60,6 +62,7 @@
 | | 论文 | 时间 | 读它是为了知道 |
 |---|---|---|---|
 | | [UniPi](https://arxiv.org/abs/2302.00111) | 2023-01 | 先画视频，再读出动作 |
+| ★ | [UVA](https://arxiv.org/abs/2503.00200) | 2025-02 | 动作和画面一起学，用时可以只出动作，实验 07 用的模型 |
 | | [Ctrl-World](https://arxiv.org/abs/2510.10125) | 2025-10 | 给机器人操作用的可控世界模型 |
 | | [Motus](https://arxiv.org/abs/2512.13030) | 2025-12 | 统一几种模型的尝试 |
 | | [Cosmos Policy](https://arxiv.org/abs/2601.16163) | 2026-01 | 直接微调视频模型来控制 |
