@@ -13,6 +13,8 @@ Most world-model repositories are excellent paper lists. This project is differe
 
 [中文版（主版本）](./README.md)
 
+> The Chinese version is the primary one and covers more: a five-chapter primer for people who know LLMs, a [VLA track](./docs/vla/README.md), [five lectures on world models](./docs/world_models/README.md), and a hands-on lab that [fine-tunes LingBot-VLA 2.0 on a 24 GB Mac](./labs/05_finetune_lingbot/README.md).
+
 ## Who This Helps
 
 | Reader goal | What to read first |
@@ -62,6 +64,8 @@ cd World-Models-From-Zero
 python3 labs/01_latent_dynamics/run.py --quick
 python3 labs/02_imagination_planning/run.py --quick
 python3 labs/03_jepa_latent_prediction/run.py --quick
+python3 labs/04_look_at_demo/run.py --quick
+python3 labs/06_flow_matching/run.py --quick
 python3 scripts/check_repo.py
 python3 -m unittest discover -s tests
 ```

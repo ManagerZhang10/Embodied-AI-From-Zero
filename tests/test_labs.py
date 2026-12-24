@@ -36,6 +36,12 @@ class LabSmokeTests(unittest.TestCase):
         output = self.run_lab("labs/04_look_at_demo/run.py")
         self.assertIn("夹爪", output)
 
+    def test_flow_matching(self) -> None:
+        output = self.run_lab("labs/06_flow_matching/run.py")
+        self.assertIn("走  1 小步  左绕 0  右绕 0  撞上 100", output)
+        self.assertIn("走 10 小步", output)
+        self.assertTrue(output.rstrip().endswith("撞上 0"))
+
 
 if __name__ == "__main__":
     unittest.main()
